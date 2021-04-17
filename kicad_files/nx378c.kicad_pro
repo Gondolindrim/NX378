@@ -386,7 +386,7 @@
       "idf": "",
       "netlist": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "nx378c_v0.1.0.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -429,7 +429,7 @@
   },
   "sheets": [
     [
-      "3b238872-f329-455b-a293-bd86072024a4",
+      "e7c5be60-6ab8-45c4-b7d5-84c8e53b7b3e",
       ""
     ]
   ],
