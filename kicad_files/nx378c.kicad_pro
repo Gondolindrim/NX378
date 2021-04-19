@@ -386,7 +386,7 @@
       "idf": "",
       "netlist": "",
       "specctra_dsn": "",
-      "step": "../../release/nx378c_v1.0.0.step",
+      "step": "../../release/release/nx378_v1.0.1.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
