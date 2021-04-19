@@ -4580,7 +4580,7 @@
     (property "Value" "NX378C label" (id 1) (at 111.125 427.99 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "NX378C_footprints:nx378_label" (id 2) (at 107.95 427.355 0)
+    (property "Footprint" "NX378_footprints:nx378_label" (id 2) (at 107.95 427.355 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 107.95 427.355 0)
@@ -4597,7 +4597,7 @@
     (property "Value" "Noxary Crest" (id 1) (at 111.76 434.975 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "NX378C_footprints:noxary_logo_plated_outline_9.4x10mm" (id 2) (at 107.95 433.705 0)
+    (property "Footprint" "NX378_footprints:noxary_logo_plated_outline_9.4x10mm" (id 2) (at 107.95 433.705 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 107.95 433.705 0)
@@ -9350,10 +9350,10 @@
       (reference "D81") (unit 1) (value "1N4148W") (footprint "acheron_Components:D_SOD-123")
     )
     (path "/13e2f133-ca50-4e3b-84c6-1259081d019e"
-      (reference "GR1") (unit 1) (value "NX378C label") (footprint "NX378C_footprints:nx378_label")
+      (reference "GR1") (unit 1) (value "NX378C label") (footprint "NX378_footprints:nx378_label")
     )
     (path "/9ed5ca84-e953-4108-8f72-e37d9e2f7561"
-      (reference "GR2") (unit 1) (value "Noxary Crest") (footprint "NX378C_footprints:noxary_logo_plated_outline_9.4x10mm")
+      (reference "GR2") (unit 1) (value "Noxary Crest") (footprint "NX378_footprints:noxary_logo_plated_outline_9.4x10mm")
     )
     (path "/08e7780e-7028-4b39-a72e-8b6ee83090f4"
       (reference "GR3") (unit 1) (value "Gondo Logo") (footprint "gondolindrim_kicad_logos:gondolindrim_circuit-tree_10.4x12")
