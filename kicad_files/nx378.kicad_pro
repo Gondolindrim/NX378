@@ -436,7 +436,7 @@
       "idf": "",
       "netlist": "",
       "specctra_dsn": "",
-      "step": "../../release/release/nx378_v1.0.1.step",
+      "step": "../release/nx378_beta-rc1_3dmodel.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
