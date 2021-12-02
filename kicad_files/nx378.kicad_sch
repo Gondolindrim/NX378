@@ -6,8 +6,8 @@
 
   (title_block
     (title "Noxary 378C PCB schematic")
-    (date "2021-11-29")
-    (rev "V2.0.4")
+    (date "2021-12-02")
+    (rev "V2.0.5")
     (company "Designed by Gondolindrim")
     (comment 1 "For Noxary")
   )
