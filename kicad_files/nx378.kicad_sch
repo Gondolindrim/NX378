@@ -6,8 +6,8 @@
 
   (title_block
     (title "Noxary 378C PCB schematic")
-    (date "2022-02-07")
-    (rev "V2.1.0")
+    (date "2022-02-16")
+    (rev "V2.1.1")
     (company "Designed by Gondolindrim")
     (comment 1 "For Noxary")
   )
@@ -7859,7 +7859,7 @@
     (property "Value" "10u" (id 1) (at 150.495 111.76 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "AVX" (id 2) (at 147.32 111.76 0)
+    (property "Footprint" "acheron_Components:CP_EIA-3216-10_Kemet-I_Pad1.58x1.35mm_HandSolder" (id 2) (at 147.32 111.76 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "TAJA106K016RNJ" (id 3) (at 147.32 111.76 0)
@@ -7872,9 +7872,6 @@
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Description" "C3216 (CASE A)" (id 6) (at 147.32 111.76 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Keycode" "16V 10uF Tantallum" (id 7) (at 147.32 111.76 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Manufacturer" "AVX" (id 8) (at 147.32 111.76 0)
@@ -10287,7 +10284,7 @@
   )
 
   (symbol (lib_id "Connector_Generic:Conn_01x07") (at 175.895 141.605 0) (unit 1)
-    (in_bom yes) (on_board yes) (fields_autoplaced)
+    (in_bom no) (on_board yes) (fields_autoplaced)
     (uuid bca6fa71-a776-4dce-a017-05fe67382070)
     (property "Reference" "X2" (id 0) (at 179.07 140.3349 0)
       (effects (font (size 1.27 1.27)) (justify left))
@@ -12090,7 +12087,7 @@
       (reference "C10") (unit 1) (value "10n") (footprint "Capacitor_SMD:C_0402_1005Metric")
     )
     (path "/61cc466d-a9d1-4ebe-847f-b335b48a8ca7"
-      (reference "C11") (unit 1) (value "10u") (footprint "AVX")
+      (reference "C11") (unit 1) (value "10u") (footprint "acheron_Components:CP_EIA-3216-10_Kemet-I_Pad1.58x1.35mm_HandSolder")
     )
     (path "/572f6ee6-6606-4269-b122-feba9433f92e"
       (reference "C12") (unit 1) (value "10u") (footprint "Capacitor_SMD:C_0805_2012Metric")
