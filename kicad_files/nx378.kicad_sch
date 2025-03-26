@@ -4728,6 +4728,12 @@
 		(uuid "0ae82096-0994-4fb0-9a2a-d4ac4804abac")
 	)
 	(junction
+		(at 403.86 463.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b096aaf-2e88-464e-ba3c-99d6da1f91cb")
+	)
+	(junction
 		(at 349.25 463.55)
 		(diameter 1.016)
 		(color 0 0 0 0)
@@ -4810,6 +4816,12 @@
 		(diameter 1.016)
 		(color 0 0 0 0)
 		(uuid "19b0959e-a79b-43b2-a5ad-525ced7e9131")
+	)
+	(junction
+		(at 412.75 454.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a0637f8-3dd3-485c-820b-8ddfe3e126bd")
 	)
 	(junction
 		(at 412.75 514.35)
@@ -4906,6 +4918,12 @@
 		(diameter 1.016)
 		(color 0 0 0 0)
 		(uuid "2e842263-c0ba-46fd-a760-6624d4c78278")
+	)
+	(junction
+		(at 425.45 501.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e9fcf99-89d1-40b7-b029-be421710f4e7")
 	)
 	(junction
 		(at 120.65 425.45)
@@ -5730,6 +5748,12 @@
 		(uuid "f449bd37-cc90-4487-aee6-2a20b8d2843a")
 	)
 	(junction
+		(at 438.15 476.25)
+		(diameter 1.016)
+		(color 0 0 0 0)
+		(uuid "f4781935-5dbc-44df-a6cf-3f5bdbf3d390")
+	)
+	(junction
 		(at 349.25 425.45)
 		(diameter 1.016)
 		(color 0 0 0 0)
@@ -5944,6 +5968,26 @@
 			(type solid)
 		)
 		(uuid "09f72148-4129-4f20-8731-35c0f02b1369")
+	)
+	(wire
+		(pts
+			(xy 405.13 464.82) (xy 403.86 464.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0acbaae4-b457-410b-867e-c79a06b22d34")
+	)
+	(wire
+		(pts
+			(xy 438.15 476.25) (xy 438.15 481.33)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "0b1142b6-1c56-4365-955a-a1d654242eac")
 	)
 	(wire
 		(pts
@@ -7667,6 +7711,16 @@
 	)
 	(wire
 		(pts
+			(xy 425.45 501.65) (xy 425.45 539.75)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "53dbdc5f-1223-4d76-a6a3-e3f71d230a04")
+	)
+	(wire
+		(pts
 			(xy 336.55 374.65) (xy 336.55 378.46)
 		)
 		(stroke
@@ -8087,6 +8141,16 @@
 	)
 	(wire
 		(pts
+			(xy 425.45 501.65) (xy 429.26 501.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63b2e779-3519-4aee-adc7-4d971859505a")
+	)
+	(wire
+		(pts
 			(xy 285.75 400.05) (xy 260.35 400.05)
 		)
 		(stroke
@@ -8117,7 +8181,7 @@
 	)
 	(wire
 		(pts
-			(xy 412.75 476.25) (xy 463.55 476.25)
+			(xy 412.75 476.25) (xy 438.15 476.25)
 		)
 		(stroke
 			(width 0)
@@ -8947,7 +9011,7 @@
 	)
 	(wire
 		(pts
-			(xy 425.45 463.55) (xy 425.45 539.75)
+			(xy 425.45 463.55) (xy 425.45 501.65)
 		)
 		(stroke
 			(width 0)
@@ -9184,6 +9248,16 @@
 			(type solid)
 		)
 		(uuid "8e92eba8-8ef4-4c7e-a0e6-62c8b7fb7320")
+	)
+	(wire
+		(pts
+			(xy 412.75 454.66) (xy 414.02 454.66)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "8eaf94d1-d68d-43e5-aa44-074655c76c63")
 	)
 	(wire
 		(pts
@@ -9484,6 +9558,16 @@
 			(type dash)
 		)
 		(uuid "996fc317-cad9-4eb8-8839-6fa49e0b3702")
+	)
+	(wire
+		(pts
+			(xy 403.86 464.82) (xy 403.86 463.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99cf6c75-a369-4b80-a947-e7bbb60b6398")
 	)
 	(wire
 		(pts
@@ -10074,6 +10158,16 @@
 			(type solid)
 		)
 		(uuid "b6eb9f15-f234-4c43-b47f-a42388c80c19")
+	)
+	(wire
+		(pts
+			(xy 438.15 476.25) (xy 463.55 476.25)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "b7237c12-aa2a-4fc6-8597-605f59a80e6e")
 	)
 	(wire
 		(pts
@@ -10744,6 +10838,16 @@
 			(type solid)
 		)
 		(uuid "d02af1c2-d19a-456b-b9c9-9184b1ae99db")
+	)
+	(wire
+		(pts
+			(xy 414.02 454.66) (xy 414.02 455.93)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "d0450ccf-60e2-48bc-a665-472cd0087477")
 	)
 	(wire
 		(pts
@@ -11427,6 +11531,16 @@
 	)
 	(wire
 		(pts
+			(xy 438.15 488.95) (xy 438.15 492.76)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "f32804a3-d497-4813-a5fb-dcacb96ada0f")
+	)
+	(wire
+		(pts
 			(xy 234.95 47.625) (xy 234.95 53.34)
 		)
 		(stroke
@@ -11886,7 +12000,6 @@
 	)
 	(label "PA9"
 		(at 285.75 101.6 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1 1)
@@ -12654,7 +12767,7 @@
 	)
 	(global_label "C5"
 		(shape output)
-		(at 247.65 53.34 90)
+		(at 260.35 53.34 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12663,7 +12776,7 @@
 		)
 		(uuid "5b4fbfe3-8b66-43c9-8f45-0364b7220163")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 247.7294 35.3845 90)
+			(at 260.4294 35.3845 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12920,7 +13033,7 @@
 	)
 	(global_label "C6"
 		(shape output)
-		(at 254 53.34 90)
+		(at 266.7 53.34 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12929,7 +13042,7 @@
 		)
 		(uuid "7a5980bd-d214-46e4-8488-955fdf2e6e3d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.0794 35.3845 90)
+			(at 266.7794 35.3845 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12961,7 +13074,7 @@
 	)
 	(global_label "C2"
 		(shape output)
-		(at 266.7 53.34 90)
+		(at 254 53.34 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12970,7 +13083,7 @@
 		)
 		(uuid "7b3ed607-aec5-40a7-9ed8-0efd31d0109d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 266.7794 35.3845 90)
+			(at 254.0794 35.3845 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13662,7 +13775,7 @@
 	)
 	(global_label "CAPS_INDICATOR"
 		(shape output)
-		(at 260.35 53.34 90)
+		(at 247.65 53.34 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13671,7 +13784,7 @@
 		)
 		(uuid "e8aeb0ec-37dd-4ba1-81f5-8e97df30debb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 260.4294 35.3845 90)
+			(at 247.7294 35.3845 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15452,11 +15565,12 @@
 		(dnp no)
 		(uuid "108ad6d2-43bd-4627-8558-54a571c103ca")
 		(property "Reference" "SW74"
-			(at 133.35 539.115 0)
+			(at 129.54 537.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -15496,11 +15610,12 @@
 			)
 		)
 		(property "Keycode" "LGUI"
-			(at 133.35 541.02 0)
+			(at 129.54 539.115 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -16229,11 +16344,12 @@
 		(dnp no)
 		(uuid "182f2c4d-f235-4b32-831b-60038441d5a0")
 		(property "Reference" "SW17"
-			(at 438.15 386.715 0)
+			(at 435.61 385.445 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -16273,11 +16389,12 @@
 			)
 		)
 		(property "Keycode" "BSPC"
-			(at 438.15 388.62 0)
+			(at 435.61 387.35 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -17944,11 +18061,12 @@
 		(dnp no)
 		(uuid "273f309f-c803-4f9d-bfc3-35699408ca6c")
 		(property "Reference" "SW85"
-			(at 388.62 540.385 0)
+			(at 383.54 542.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -17988,11 +18106,12 @@
 			)
 		)
 		(property "Keycode" "RALT"
-			(at 388.62 542.29 0)
+			(at 383.54 544.195 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -19119,11 +19238,12 @@
 		(dnp no)
 		(uuid "34ba3414-718c-4f66-8077-66ad869aeabf")
 		(property "Reference" "SW75"
-			(at 158.75 539.115 0)
+			(at 154.94 537.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -19163,11 +19283,12 @@
 			)
 		)
 		(property "Keycode" "LALT"
-			(at 158.75 541.02 0)
+			(at 154.94 539.115 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -21378,7 +21499,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "acheron_Components:SOT-23"
 			(at 701.04 90.805 0)
 			(effects
 				(font
@@ -23844,11 +23965,12 @@
 		(dnp no)
 		(uuid "69f720cc-080b-43e9-98a8-5a2106adfa87")
 		(property "Reference" "SW51"
-			(at 412.75 462.915 0)
+			(at 408.94 461.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -23887,12 +24009,13 @@
 				(hide yes)
 			)
 		)
-		(property "Keycode" "ENTER"
-			(at 412.75 464.82 0)
+		(property "Keycode" "ANSI ENTER"
+			(at 408.94 462.915 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -24256,11 +24379,12 @@
 		(dnp no)
 		(uuid "6b17620c-7dc0-47e4-a8e2-50e48d6d5698")
 		(property "Reference" "SW83"
-			(at 160.02 540.385 0)
+			(at 154.94 542.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -24300,11 +24424,12 @@
 			)
 		)
 		(property "Keycode" "LALT"
-			(at 160.02 542.29 0)
+			(at 154.94 544.195 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -25353,6 +25478,118 @@
 			(project ""
 				(path "/e7c5be60-6ab8-45c4-b7d5-84c8e53b7b3e"
 					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 438.15 485.14 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "75e314f5-d76b-4d2f-9434-e72d54379a5f")
+		(property "Reference" "D81"
+			(at 443.6302 485.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 441.3315 485.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "acheron_Components:D_SOD-123"
+			(at 438.15 485.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 438.15 485.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 438.15 485.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" "SOD-123"
+			(at 438.15 485.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Specification" "Small-signal switching diodes"
+			(at 438.15 485.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 438.15 485.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Vendor Part Number" "LCSC C81598"
+			(at 438.15 485.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "1N4148W"
+			(at 438.15 485.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "167434a8-2e68-4a25-aecf-9af6f17748aa")
+		)
+		(pin "2"
+			(uuid "06699c47-d8dc-41e8-962c-4ebb4419c220")
+		)
+		(instances
+			(project "nx378"
+				(path "/e7c5be60-6ab8-45c4-b7d5-84c8e53b7b3e"
+					(reference "D81")
 					(unit 1)
 				)
 			)
@@ -29205,11 +29442,12 @@
 		(dnp no)
 		(uuid "9fdd29ba-5180-48af-9a72-8480eb44e33a")
 		(property "Reference" "SW77"
-			(at 387.35 539.115 0)
+			(at 383.54 537.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -29249,11 +29487,12 @@
 			)
 		)
 		(property "Keycode" "RALT"
-			(at 387.35 541.02 0)
+			(at 383.54 539.115 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -30546,11 +30785,12 @@
 		(dnp no)
 		(uuid "ab814c4b-513a-45e9-a33d-8d76bff6e572")
 		(property "Reference" "SW82"
-			(at 134.62 540.385 0)
+			(at 129.54 542.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -30590,11 +30830,12 @@
 			)
 		)
 		(property "Keycode" "LGUI"
-			(at 134.62 542.29 0)
+			(at 129.54 544.195 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -31501,11 +31742,12 @@
 		(dnp no)
 		(uuid "ba86debd-dcab-4719-8654-55bdc686b8a7")
 		(property "Reference" "SW39"
-			(at 107.315 463.55 90)
+			(at 104.14 461.645 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -31545,11 +31787,12 @@
 			)
 		)
 		(property "Keycode" "CAPS"
-			(at 109.22 463.55 90)
+			(at 104.14 463.55 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -31595,11 +31838,12 @@
 		(dnp no)
 		(uuid "bb3ca819-0bb1-4a5f-8604-6c78137c62f3")
 		(property "Reference" "SW84"
-			(at 260.985 541.02 90)
+			(at 256.54 542.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -31639,11 +31883,12 @@
 			)
 		)
 		(property "Keycode" "SPACE"
-			(at 262.89 541.02 90)
+			(at 256.54 544.195 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -33526,11 +33771,12 @@
 		(dnp no)
 		(uuid "cf911e96-0c09-47b3-9c0f-282c39c41780")
 		(property "Reference" "SW19"
-			(at 440.055 388.62 0)
+			(at 435.61 389.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -33570,11 +33816,12 @@
 			)
 		)
 		(property "Keycode" "LBSPC"
-			(at 440.055 390.525 0)
+			(at 435.61 391.795 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -34686,11 +34933,12 @@
 		(dnp no)
 		(uuid "da6b5f64-fa02-4a5e-b95f-b3db27b3ab20")
 		(property "Reference" "SW73"
-			(at 107.95 539.115 90)
+			(at 104.14 537.21 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "~"
@@ -34730,11 +34978,12 @@
 			)
 		)
 		(property "Keycode" "LCTRL"
-			(at 107.95 541.02 90)
+			(at 104.14 539.115 90)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify right)
 			)
 		)
 		(property "Manufacturer" " "
@@ -34892,11 +35141,12 @@
 		(dnp no)
 		(uuid "dc3ed7f3-c882-4146-a4c7-399652b96e4a")
 		(property "Reference" "SW76"
-			(at 259.715 539.75 90)
+			(at 256.54 537.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "~"
@@ -34936,11 +35186,12 @@
 			)
 		)
 		(property "Keycode" "SPACE"
-			(at 261.62 539.75 90)
+			(at 256.54 539.115 0)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
 		(property "Manufacturer" " "
@@ -35587,11 +35838,12 @@
 		(dnp no)
 		(uuid "e46e40ab-4901-439e-a12a-cf7502768037")
 		(property "Reference" "SW81"
-			(at 109.22 540.385 90)
+			(at 104.14 542.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "~"
@@ -35631,11 +35883,12 @@
 			)
 		)
 		(property "Keycode" "LCTRL"
-			(at 109.22 542.29 90)
+			(at 104.14 544.195 90)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify right)
 			)
 		)
 		(property "Manufacturer" " "
@@ -37537,6 +37790,102 @@
 		)
 	)
 	(symbol
+		(lib_id "acheronSymbols:Mechanical_Switch")
+		(at 414.02 464.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "f81fa1f5-f54e-4fb7-8aab-c4df137e218a")
+		(property "Reference" "SW87"
+			(at 408.94 466.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "~"
+			(at 414.02 468.63 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "acheron_MX_soldermask:MX_ISOEnter"
+			(at 414.02 464.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 414.02 464.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 414.02 464.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Keycode" "ISO ENTER"
+			(at 408.94 467.995 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" " "
+			(at 414.02 464.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Specification" "MX-style switch"
+			(at 414.02 464.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f11a7a74-40d6-42aa-8dca-4d0621c15a30")
+		)
+		(pin "2"
+			(uuid "87537baa-6cb3-4edc-8f23-6b83142eb9b9")
+		)
+		(instances
+			(project "nx378"
+				(path "/e7c5be60-6ab8-45c4-b7d5-84c8e53b7b3e"
+					(reference "SW87")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 63.5 44.45 90)
 		(unit 1)
@@ -37809,6 +38158,100 @@
 	)
 	(symbol
 		(lib_id "acheronSymbols:Mechanical_Switch")
+		(at 438.15 501.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "fd1c54df-6830-4d89-bf9a-cab18ea5311e")
+		(property "Reference" "SW88"
+			(at 437.515 501.65 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 438.15 505.46 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "acheron_MX_soldermask:MX100"
+			(at 438.15 501.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 438.15 501.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 438.15 501.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Keycode" "NUHS"
+			(at 439.42 501.65 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Manufacturer" " "
+			(at 438.15 501.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Specification" "MX-style switch"
+			(at 438.15 501.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7a2d080e-cd4e-4f97-93d0-6f61866c4bcd")
+		)
+		(pin "2"
+			(uuid "d6054bd4-ea25-4502-8c6d-124bb462f0ab")
+		)
+		(instances
+			(project "nx378"
+				(path "/e7c5be60-6ab8-45c4-b7d5-84c8e53b7b3e"
+					(reference "SW88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "acheronSymbols:Mechanical_Switch")
 		(at 387.35 387.35 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -37913,11 +38356,12 @@
 		(dnp no)
 		(uuid "fe1da598-5afa-4a4c-b148-b64608c0edc7")
 		(property "Reference" "SW54"
-			(at 109.22 464.82 90)
+			(at 104.14 466.09 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "~"
@@ -37957,11 +38401,12 @@
 			)
 		)
 		(property "Keycode" "STEPPED CAPS"
-			(at 109.22 466.725 90)
+			(at 104.14 467.995 90)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify right)
 			)
 		)
 		(property "Manufacturer" " "
