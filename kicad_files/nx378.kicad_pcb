@@ -11289,7 +11289,7 @@
 		(path "/13e2f133-ca50-4e3b-84c6-1259081d019e")
 		(sheetname "Root")
 		(sheetfile "nx378.kicad_sch")
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(pad "1" smd custom
 			(at -47.2 -2.3)
 			(size 0.1 0.1)
@@ -47396,7 +47396,7 @@
 		)
 		(fp_arc
 			(start 46.50625 -8.515)
-			(mid 46.6527 -8.868536)
+			(mid 46.652694 -8.868571)
 			(end 47.00625 -9.015)
 			(stroke
 				(width 0.1)
@@ -47407,7 +47407,7 @@
 		)
 		(fp_arc
 			(start 47.00625 5.985)
-			(mid 46.652694 5.838542)
+			(mid 46.652729 5.838536)
 			(end 46.50625 5.485)
 			(stroke
 				(width 0.1)
@@ -47418,7 +47418,7 @@
 		)
 		(fp_arc
 			(start 53.00625 -9.015)
-			(mid 53.359806 -8.868542)
+			(mid 53.359771 -8.868536)
 			(end 53.50625 -8.515)
 			(stroke
 				(width 0.1)
@@ -47429,7 +47429,7 @@
 		)
 		(fp_arc
 			(start 53.50625 5.485)
-			(mid 53.3598 5.838536)
+			(mid 53.359806 5.838571)
 			(end 53.00625 5.985)
 			(stroke
 				(width 0.1)
