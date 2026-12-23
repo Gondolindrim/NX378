@@ -4,6 +4,6 @@ The Noxary 378 is a custom "65%+10" macro mechanical keyboard designed by Noxary
 
 The PCB was designed by Gondolindrim.
 
-Due to the missing, subsequent scamming, and eventual extinctionof Noxary, there is currently no way to publicly obtain these PCBs. Hence they are made opensource.
+Due to the missing, subsequent scamming, and eventual extinction of Noxary, there is currently no way to publicly obtain these PCBs. Hence they are made opensource.
 
 These PCBs were tested and publicly sold. The QMK firmware is in my QMK fork. If you get these made yourself, I am not held liable. You are already getting files, come on. Read the license.
